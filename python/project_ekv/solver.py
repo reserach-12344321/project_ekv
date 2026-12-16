@@ -21,7 +21,11 @@ class SolverSpec:
 
     Args:
         solver: `"rodas4"` (Rosenbrock, stiff; the default) or `"dopri5"`
-            (explicit; faster only at tolerances tighter than about 1e-7).
+            (Dormand-Prince, explicit). Which is faster depends on the
+            circuit: Rodas4 when much of the run is spent near a settled
+            state, where an explicit solver is held to small steps for
+            stability; Dormand-Prince while the circuit is switching, where
+            its steps are cheaper.
         rtol: Relative error tolerance per step, > 0.
         atol: Absolute error tolerance per step, in charge units, > 0.
         dt0: Initial step size, >= 0; 0 chooses one automatically.

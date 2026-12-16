@@ -1,6 +1,7 @@
 # Project EKV
 
-Fast Monte Carlo simulation of subthreshold transistor circuits on the CPU.
+Fast Monte Carlo simulation of subthreshold transistor circuits on the CPU
+([benchmark against SciPy](examples/benchmark_vs_scipy.ipynb)).
 
 `project_ekv` integrates the deterministic dynamics of networks of subthreshold
 MOSFETs and capacitors driven by piecewise-constant voltage
@@ -77,3 +78,7 @@ solvers.
 
 - [Eigen](https://eigen.tuxfamily.org) 3.4.0 (MPL 2.0), in `cpp/third_party/Eigen`
 - [doctest](https://github.com/doctest/doctest) 2.4.11 (MIT), in `cpp/third_party/doctest.h`
+
+## License
+
+MIT; see [LICENSE](LICENSE). The bundled third-party code keeps its own license.
