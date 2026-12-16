@@ -1,0 +1,14 @@
+.venv/
+build/
+__pycache__/
+*.pyc
+*.so
+_core.pyi
+*.egg-info/
+.pytest_cache/
+_skbuild/
+.cmake/
+.skbuild-info.json
+
+# IDE
+.idea/
